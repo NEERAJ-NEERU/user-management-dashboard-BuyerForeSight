@@ -1,0 +1,59 @@
+.auth-page {
+  width: min(550px, 92vw);
+  margin: 48px auto;
+}
+
+.auth-card {
+  border: 1px solid rgba(136, 151, 179, 0.2);
+  border-radius: 16px;
+  background: #ffffff;
+  padding: 24px;
+  box-shadow: 0 12px 28px rgba(35, 59, 92, 0.09);
+}
+
+.auth-card h1 {
+  margin: 0 0 8px;
+  font-size: 1.8rem;
+  color: #1f2a44;
+}
+
+.auth-card p {
+  margin: 0 0 16px;
+  color: #5b6a8b;
+}
+
+.auth-form label {
+  display: block;
+  margin-bottom: 12px;
+  color: #333f5f;
+  font-weight: 500;
+}
+
+.auth-form input {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid rgba(136, 151, 179, 0.2);
+  border-radius: 8px;
+}
+
+.auth-button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid rgba(81, 90, 244, 0.5);
+  background: rgba(81, 90, 244, 0.2);
+  color: #2f3b8a;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-button:hover {
+  background: rgba(81, 90, 244, 0.28);
+}
+
+.auth-error {
+  color: #d22b3d;
+  margin-top: 8px;
+}

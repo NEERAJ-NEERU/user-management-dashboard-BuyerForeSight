@@ -1,0 +1,45 @@
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 10px;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  min-width: 640px;
+}
+
+.user-table th,
+.user-table td {
+  text-align: left;
+  padding: 13px 12px;
+  border-bottom: 1px solid rgba(136, 151, 179, 0.2);
+}
+
+.user-table thead th {
+  background: #f2f6ff;
+  color: #1f2a44;
+  font-weight: 600;
+}
+
+.user-table th.sortable {
+  cursor: pointer;
+  user-select: none;
+  color: #1f2a44;
+}
+
+.user-table tbody tr:hover {
+  background: rgba(81, 90, 244, 0.08);
+}
+
+.user-table tbody tr.clickable {
+  cursor: pointer;
+}
+
+.empty-state {
+  text-align: center;
+  font-style: italic;
+  color: #6e7b99;
+  padding: 22px 0;
+}

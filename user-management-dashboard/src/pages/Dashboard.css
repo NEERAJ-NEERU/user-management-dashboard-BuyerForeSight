@@ -1,0 +1,30 @@
+.page {
+  width: min(1100px, 95vw);
+  margin: 32px auto 40px;
+  text-align: left;
+  background: #ffffff;
+  border: 1px solid rgba(136, 151, 179, 0.2);
+  border-radius: 18px;
+  box-shadow: 0 14px 30px rgba(35, 59, 92, 0.1);
+  padding: 24px;
+}
+
+.page-header {
+  margin-bottom: 18px;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #1f2a44;
+}
+
+.page-header p {
+  margin: 8px 0 0;
+  color: #4f5c78;
+}
+
+.error {
+  color: #d22b3d;
+  margin: 10px 0;
+}
